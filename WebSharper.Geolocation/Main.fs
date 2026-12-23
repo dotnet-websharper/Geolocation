@@ -34,7 +34,7 @@ module Definition =
         Class "GeolocationPosition"
         |+> Instance [
             "coords" =? GeolocationCoordinates
-            "timestamp" =? T<int>
+            "timestamp" =? T<float>
 
             "toJSON" => T<unit> ^-> T<obj>
         ]
